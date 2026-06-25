@@ -1,2 +1,2 @@
-# weather-app
-Weather App A simple web-based weather application that allows users to check the current weather conditions of any city. Enter a city name to get real-time temperature, humidity, wind speed, and weather 
+Weather App
+A simple web-based weather application that allows users to check the current weather conditions of any city. Enter a city name to get real-time temperature, humidity, wind speed, and weather description.Key Features:🌤️ Get current weather data for any city📍 Displays temperature, humidity, wind speed, and weather conditions🔍 Simple and intuitive interface💻 Built with HTML, CSS, and JavaScript using OpenWeatherMap API
